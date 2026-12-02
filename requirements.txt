@@ -1,0 +1,11 @@
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+pyarrow==16.1.0
+scikit-learn==1.5.1
+lightgbm==4.5.0
+xgboost==2.1.1
+matplotlib==3.9.2
+joblib==1.4.2
+streamlit==1.38.0
+pytest==8.3.2
