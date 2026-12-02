@@ -1,0 +1,179 @@
+{
+  "donnees": {
+    "contrats": 678013,
+    "exposition": 358360.10546298383,
+    "sinistres_retenus": 26405,
+    "contrats_sinistres_sans_montant": 9116,
+    "lignes_profil_repete": 149250,
+    "frequence": 0.07368286703087673,
+    "cout_moyen_ecrete": 1600.781664569382,
+    "contrats_app": 542370,
+    "contrats_test": 135643
+  },
+  "frequence": {
+    "Constante": {
+      "deviance_cv": 0.47733349987841084,
+      "arbres": null,
+      "params": {},
+      "deviance_test": 0.48097133980302476,
+      "gini_test": 0.0,
+      "reel_sur_predit": 1.0119388310434823
+    },
+    "GLM Poisson": {
+      "deviance_cv": 0.45423507861509327,
+      "arbres": null,
+      "params": {},
+      "deviance_test": 0.45706011376460265,
+      "gini_test": 0.2944538191454874,
+      "reel_sur_predit": 1.011046656913924
+    },
+    "LightGBM": {
+      "deviance_cv": 0.44989728722236777,
+      "arbres": 239,
+      "params": {
+        "num_leaves": 32,
+        "min_data_in_leaf": 2000,
+        "lambda_l2": 20
+      },
+      "deviance_test": 0.45244604288959855,
+      "gini_test": 0.31459624723843105,
+      "reel_sur_predit": 1.0109785957369284
+    },
+    "XGBoost": {
+      "deviance_cv": 0.4499805558414266,
+      "arbres": 364,
+      "params": {
+        "max_depth": 6,
+        "min_child_weight": 30,
+        "lambda": 20
+      },
+      "deviance_test": 0.45229391621864645,
+      "gini_test": 0.31514174578487997,
+      "reel_sur_predit": 1.0108336280594885
+    },
+    "LightGBM libre": {
+      "deviance_cv": 0.44674728318442314,
+      "arbres": 239,
+      "params": {
+        "num_leaves": 32,
+        "min_data_in_leaf": 500,
+        "lambda_l2": 5
+      },
+      "deviance_test": 0.4490969003230352,
+      "gini_test": 0.32665420283288193,
+      "reel_sur_predit": 1.0106917836413276
+    },
+    "GLM + LightGBM libre": {
+      "deviance_cv": 0.44703741319405943,
+      "arbres": 348,
+      "params": {
+        "num_leaves": 32,
+        "min_data_in_leaf": 500,
+        "lambda_l2": 5
+      },
+      "deviance_test": 0.4489530688070586,
+      "gini_test": 0.32711871612723087,
+      "reel_sur_predit": 1.010645592788593
+    }
+  },
+  "cout_moyen": {
+    "Constante": {
+      "deviance_cv": 1.0288684499562208,
+      "arbres": null,
+      "params": {},
+      "deviance_test": 1.0292275067960468,
+      "reel_sur_predit": 0.9829720311260073
+    },
+    "GLM Gamma": {
+      "deviance_cv": 1.0231539926472484,
+      "arbres": null,
+      "params": {},
+      "deviance_test": 1.0368826147049979,
+      "reel_sur_predit": 0.9834451468635149
+    },
+    "LightGBM": {
+      "deviance_cv": 1.0167400478506705,
+      "arbres": 205,
+      "params": {
+        "num_leaves": 4,
+        "min_data_in_leaf": 300,
+        "lambda_l2": 20,
+        "learning_rate": 0.02
+      },
+      "deviance_test": 1.0310595948583892,
+      "reel_sur_predit": 0.9832425792313547
+    }
+  },
+  "tweedie": {
+    "LightGBM Tweedie": {
+      "deviance_cv": 66.74287181214618,
+      "arbres": 106,
+      "params": {
+        "num_leaves": 16,
+        "min_data_in_leaf": 1000,
+        "lambda_l2": 5
+      }
+    }
+  },
+  "prime_pure": {
+    "Tarif unique": {
+      "deviance_tweedie_test": 70.82036392961612,
+      "gini_test": 0.0,
+      "reel_sur_predit": 0.9947075681260891
+    },
+    "GLM × GLM": {
+      "deviance_tweedie_test": 67.41716367596402,
+      "gini_test": 0.3088668595312659,
+      "reel_sur_predit": 0.9934869274437558
+    },
+    "LightGBM Tweedie": {
+      "deviance_tweedie_test": 66.89299370355882,
+      "gini_test": 0.32515578619796237,
+      "reel_sur_predit": 0.9938125250285555
+    },
+    "LightGBM × LightGBM": {
+      "deviance_tweedie_test": 66.74895611758197,
+      "gini_test": 0.33050846866787775,
+      "reel_sur_predit": 0.9938959902229488
+    }
+  },
+  "retenu": {
+    "frequence": "LightGBM",
+    "cout_moyen": "LightGBM"
+  },
+  "gain_gini_prime_vs_glm": {
+    "ecart": 0.02164160913661184,
+    "ic95_bas": 0.01102386999479491,
+    "ic95_haut": 0.03359189917662558
+  },
+  "gain_gini_frequence_vs_glm": {
+    "ecart": 0.020142428092943643,
+    "ic95_bas": 0.014138798247383875,
+    "ic95_haut": 0.02751391945696756
+  },
+  "concurrence_a_glm_b_ml": {
+    "part_a": 0.4890509265537187,
+    "part_b": 0.5109490734462813,
+    "sp_a": 0.8527077807908462,
+    "sp_b": 0.6869761251862788,
+    "sp_si_seul": 0.695440849210629
+  },
+  "graves": {
+    "nb_graves": 167,
+    "part_nombre": 0.007904577081459743,
+    "taux_graves": 0.4527240070610498,
+    "taux_graves_sans_le_plus_gros": 0.33330688512704854,
+    "gpd_xi": 0.7987495557262145,
+    "gpd_sigma": 24029.703248099162
+  },
+  "part_profils_prime_en_baisse_avec_malus": 0.0,
+  "primes_test": {
+    "commerciale_moyenne": 245.2431433387416,
+    "quantiles_1_50_99": [
+      70.50838143690271,
+      209.29409580436138,
+      1196.2656301341528
+    ],
+    "charge_totale_reelle_sur_prime_pure": 0.8617813941231214
+  }
+}
